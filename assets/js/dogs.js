@@ -5,7 +5,7 @@ const dogs = [
 
     category: "working",
 
-    price: 2800,
+    price: 4800,
 
     image: "assets/images/dogs/german-shepherd.jpg",
 
@@ -138,7 +138,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 2450,
+    price: 3450,
 
     image: "assets/images/dogs/english-springer-spaniel.jpg",
 
@@ -269,7 +269,7 @@ const dogs = [
 
     category: "hound",
 
-    price: 2500,
+    price: 4500,
 
     image: "assets/images/dogs/Greyhound.jpg",
 
@@ -404,7 +404,7 @@ const dogs = [
 
     category: "companion",
 
-    price: 2200,
+    price: 5200,
 
     image: "assets/images/dogs/Bichon-Frise.jpg",
 
@@ -533,7 +533,7 @@ const dogs = [
 
     category: "non-sporting",
 
-    price: 2500,
+    price: 4500,
 
     image: "assets/images/dogs/shiba-inu.jpg",
 
@@ -665,7 +665,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 2500,
+    price: 4500,
 
     image: "assets/images/dogs/golden-retriever.jpg",
 
@@ -793,7 +793,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3200,
+    price: 5200,
 
     image: "assets/images/dogs/rottweiler.jpeg",
 
@@ -918,7 +918,7 @@ const dogs = [
 
     category: "working",
 
-    price: 2900,
+    price: 4900,
 
     image: "assets/images/dogs/siberian-husky.jpg",
 
@@ -1048,7 +1048,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 2600,
+    price: 4600,
 
     image: "assets/images/dogs/labrador-retriever.jpg",
 
@@ -1175,7 +1175,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3400,
+    price: 6400,
 
     image: "assets/images/dogs/doberman-pinscher.jpg",
 
@@ -1302,7 +1302,7 @@ const dogs = [
 
     category: "working",
 
-    price: 2400,
+    price: 3400,
 
     image: "assets/images/dogs/boxer.jpg",
 
@@ -1429,7 +1429,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3200,
+    price: 4200,
 
     image: "assets/images/dogs/great-dane.jpg",
 
@@ -1676,7 +1676,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3100,
+    price: 4100,
 
     image: "assets/images/dogs/bernese-mountain-dog.jpg",
 
@@ -1798,7 +1798,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 3500,
+    price: 5500,
 
     image: "assets/images/dogs/cane-corso.jpg",
 
@@ -1924,7 +1924,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3600,
+    price: 4900,
 
     image: "assets/images/dogs/belgian-malinois.jpg",
 
@@ -2048,7 +2048,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 3300,
+    price: 4300,
 
     image: "assets/images/dogs/bullmastiff.jpg",
 
@@ -2298,7 +2298,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3400,
+    price: 3700,
 
     image: "assets/images/dogs/rhodesian-ridgeback.jpg",
 
@@ -2421,7 +2421,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 2200,
+    price: 3200,
 
     image: "assets/images/dogs/beagle.jpg",
 
@@ -2545,7 +2545,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 2200,
+    price: 5200,
 
     image: "assets/images/dogs/dachshund.jpg",
 
@@ -2672,7 +2672,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 3900,
+    price: 5900,
 
     image: "assets/images/dogs/french-bulldog.jpg",
 
@@ -2801,7 +2801,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 3400,
+    price: 6400,
 
     image: "assets/images/dogs/english-bulldog.jpg",
 
@@ -2927,7 +2927,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 2200,
+    price: 2700,
 
     image: "assets/images/dogs/pug.jpg",
 
@@ -3050,7 +3050,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 2800,
+    price: 4800,
 
     image: "assets/images/dogs/pomeranian.jpg",
 
@@ -3181,7 +3181,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 2800,
+    price: 4800,
 
     image: "assets/images/dogs/yorkshire-terrier.jpg",
 
@@ -3304,7 +3304,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 2900,
+    price: 5900,
 
     image: "assets/images/dogs/maltese.jpg",
 
@@ -3426,7 +3426,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 2700,
+    price: 4750,
 
     image: "assets/images/dogs/shih-tzu.jpg",
 
@@ -3554,7 +3554,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 2600,
+    price: 3600,
 
     image: "assets/images/dogs/papillon.jpg",
 
@@ -3678,7 +3678,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 2400,
+    price: 3400,
 
     image: "assets/images/dogs/chihuahua.jpg",
 
@@ -3807,7 +3807,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3300,
+    price: 4300,
 
     image: "assets/images/dogs/border-collie.jpg",
 
@@ -3936,7 +3936,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3300,
+    price: 5300,
 
     image: "assets/images/dogs/australian-shepherd.jpg",
 
@@ -4062,7 +4062,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3200,
+    price: 5200,
 
     image: "assets/images/dogs/pembroke-welsh-corgi.jpg",
 
@@ -4188,7 +4188,7 @@ const dogs = [
 
     category: "working",
 
-    price: 2900,
+    price: 4900,
 
     image: "assets/images/dogs/shetland-sheepdog.jpg",
 
@@ -4313,7 +4313,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3400,
+    price: 4400,
 
     image: "assets/images/dogs/old-english-sheepdog.jpg",
 
@@ -4438,7 +4438,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3800,
+    price: 4800,
 
     image: "assets/images/dogs/samoyed.jpg",
 
@@ -4562,7 +4562,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3900,
+    price: 4900,
 
     image: "assets/images/dogs/newfoundland.jpg",
 
@@ -4686,7 +4686,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3000,
+    price: 4000,
 
     image: "assets/images/dogs/australian-cattle-dog.jpg",
 
@@ -4810,7 +4810,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3600,
+    price: 4600,
 
     image: "assets/images/dogs/alaskan-malamute.jpg",
 
@@ -5184,7 +5184,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 3000,
+    price: 3700,
 
     image: "assets/images/dogs/cocker-spaniel.jpg",
 
@@ -5313,7 +5313,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 3100,
+    price: 3900,
 
     image: "assets/images/dogs/brittany-spaniel.jpg",
 
@@ -5438,7 +5438,7 @@ const dogs = [
 
     category: "terrier",
 
-    price: 1900,
+    price: 2600,
 
     image: "assets/images/dogs/Miniature-Schnauzer.jpg",
 
@@ -5567,7 +5567,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 3300,
+    price: 4300,
 
     image: "assets/images/dogs/irish-setter.jpg",
 
@@ -5691,7 +5691,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 3300,
+    price: 4300,
 
     image: "assets/images/dogs/gordon-setter.jpg",
 
@@ -5813,7 +5813,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3200,
+    price: 4900,
 
     image: "assets/images/dogs/bloodhound.jpg",
 
@@ -5935,7 +5935,7 @@ const dogs = [
 
     category: "hound",
 
-    price: 2800,
+    price: 3800,
 
     image: "assets/images/dogs/basset-hound.jpg",
 
@@ -6059,7 +6059,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 2900,
+    price: 3900,
 
     image: "assets/images/dogs/whippet.jpg",
 
@@ -6189,7 +6189,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 3500,
+    price: 5500,
 
     image: "assets/images/dogs/toy-poodle.jpg",
 
@@ -6446,7 +6446,7 @@ const dogs = [
 
     category: "toy",
 
-    price: 3100,
+    price: 4100,
 
     image: "assets/images/dogs/japanese-chin.jpg",
 
@@ -6570,7 +6570,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3700,
+    price: 4700,
 
     image: "assets/images/dogs/giant-schnauzer.jpg",
 
@@ -6692,7 +6692,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 3300,
+    price: 4300,
 
     image: "assets/images/dogs/chesapeake-bay-retriever.jpg",
 
@@ -6817,7 +6817,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 2800,
+    price: 6800,
 
     image: "assets/images/dogs/pit-bull.jpg",
 
@@ -6946,7 +6946,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 8500,
+    price: 9500,
 
     image: "assets/images/dogs/tibetan-mastiff.jpg",
 
@@ -7075,7 +7075,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 4200,
+    price: 5200,
 
     image: "assets/images/dogs/boerboel.jpg",
 
@@ -7201,7 +7201,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 3900,
+    price: 5900,
 
     image: "assets/images/dogs/chow-chow.jpg",
 
@@ -7326,7 +7326,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 4800,
+    price: 5600,
 
     image: "assets/images/dogs/azawakh.jpg",
 
@@ -7455,7 +7455,7 @@ const dogs = [
 
     category: "sporting",
 
-    price: 3800,
+    price: 4800,
 
     image: "assets/images/dogs/afghan-hound.jpg",
 
@@ -7712,7 +7712,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 4300,
+    price: 5300,
 
     image: "assets/images/dogs/kangal-shepherd.jpg",
 
@@ -7836,7 +7836,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 4300,
+    price: 5300,
 
     image: "assets/images/dogs/neapolitan-mastiff.jpg",
 
@@ -7961,7 +7961,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 3700,
+    price: 4900,
 
     image: "assets/images/dogs/dogo-argentino.jpg",
 
@@ -8209,7 +8209,7 @@ const dogs = [
 
     category: "working",
 
-    price: 4100,
+    price: 4700,
 
     image: "assets/images/dogs/irish-wolfhound.jpg",
 
@@ -8336,7 +8336,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 4100,
+    price: 5100,
 
     image: "assets/images/dogs/komondor.jpg",
 
@@ -8457,7 +8457,7 @@ const dogs = [
 
     category: "working",
 
-    price: 3900,
+    price: 4900,
 
     image: "assets/images/dogs/black-russian-terrier.jpg",
 
@@ -8579,7 +8579,7 @@ const dogs = [
 
     category: "guard",
 
-    price: 3800,
+    price: 5800,
 
     image: "assets/images/dogs/presa-canario.jpg",
 
